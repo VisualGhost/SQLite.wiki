@@ -1,7 +1,3 @@
-Welcome to the SQLite wiki!
-
-Here are tables:
-
 **Orders** table: 
 ``` 
 ========================================================== 
